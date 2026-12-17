@@ -1,0 +1,11 @@
+body {
+    background-color: #6d78dd;
+    width: 700px;
+    justify-content: center;
+    margin: 0 auto;
+}
+
+.login-button {
+    background-color: #747fec;
+    border-color: #747fec;
+}

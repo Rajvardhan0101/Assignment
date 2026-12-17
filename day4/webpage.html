@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="webpage.css">
+    <title>Sunbeam Infotech</title>
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a href="#" class="brand" aria-label="Sunbeam Infotech home">
+                <img src="logo.jpg" alt="Sunbeam Infotech logo" class="brand-logo">
+                <div class="brand-text">
+                    <strong>Sunbeam Infotech</strong>
+                    <span>Empowering Careers Through Technology</span>
+                </div>
+            </a>
+
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="#">Home</a>
+                <a href="#">Courses</a>
+                <a href="#">Admission</a>
+                <a href="#">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="hero">
+        <div class="hero-overlay"></div>
+        <section class="hero-content">
+            <h1>Welcome to Sunbeam Infotech</h1>
+            <p>
+                Build your future with quality education, expert faculty,
+                industry-oriented training and excellent career opportunities.
+            </p>
+            <a href="#" class="admission-button">Apply for Admission</a>
+        </section>
+    </main>
+
+    <section class="courses-section">
+        <div class="courses-heading">
+            <h2>Our Courses</h2>
+            <p>Explore our professional training programs and career-oriented courses.</p>
+        </div>
+
+        <div class="course-grid">
+            <article class="course-card">
+                <div class="course-icon" aria-hidden="true">💻</div>
+                <h3>CDAC Courses</h3>
+                <p>
+                    Professional postgraduate diploma programs designed to develop
+                    advanced IT skills and prepare students for careers in the software industry.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <div class="course-icon" aria-hidden="true">🎓</div>
+                <h3>Internship Courses</h3>
+                <p>
+                    Gain practical industry experience through hands-on projects,
+                    technical training and real-world application development.
+                </p>
+            </article>
+
+            <article class="course-card">
+                <div class="course-icon" aria-hidden="true">📚</div>
+                <h3>Modular Courses</h3>
+                <p>
+                    Learn specific technologies and programming skills through short-term,
+                    focused training programs designed for professional development.
+                </p>
+            </article>
+        </div>
+    </section>
+
+    <section class="enquiry-section">
+        <div class="enquiry-heading">
+            <h2>Admission Enquiry</h2>
+            <p>Fill out the form below to enquire about admissions.</p>
+        </div>
+
+        <form class="enquiry-form">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="full-name"
+                   placeholder="Enter your full name" required>
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email"
+                   placeholder="Enter your email" required>
+
+            <label for="phone">Phone Number</label>
+            <input type="tel" id="phone" name="phone"
+                   placeholder="Enter your phone number" required>
+
+            <label for="course">Select Course</label>
+            <select id="course" name="course" required>
+                <option value="">-- Select a Course --</option>
+                <option value="cdac">CDAC Courses</option>
+                <option value="internship">Internship Courses</option>
+                <option value="modular">Modular Courses</option>
+            </select>
+
+            <label for="address">Address</label>
+            <textarea id="address" name="address" rows="4"
+                      placeholder="Enter your address" required></textarea>
+
+            <button type="submit">Submit Enquiry</button>
+        </form>
+    </section>
+</body>
+</html>
