@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission | Sunbeam Infotech</title>
+    <link rel="stylesheet" href="webpage.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-content">
+            <a href="index.html" class="brand">
+                <img src="logo.jpg" alt="Sunbeam Infotech logo" class="brand-logo">
+                <div class="brand-text"><strong>Sunbeam Infotech</strong><span>Empowering Careers Through Technology</span></div>
+            </a>
+            <nav class="main-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="courses.html">Courses</a>
+                <a href="admission.html">Admission</a>
+                <a href="contact.html">Contact</a>
+                <a href="login.html">Login</a>
+                <a href="register.html">Register</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="page-header">
+            <h1>Admission Enquiry</h1>
+            <p>Tell us about your interests and our team will help you choose the right course.</p>
+        </section>
+        <section class="content-section">
+            <form class="page-form">
+                <label for="name">Full Name</label>
+                <input id="name" name="name" type="text" required>
+                <label for="email">Email Address</label>
+                <input id="email" name="email" type="email" required>
+                <label for="phone">Phone Number</label>
+                <input id="phone" name="phone" type="tel" required>
+                <label for="course">Course</label>
+                <select id="course" name="course" required>
+                    <option value="">Select a course</option>
+                    <option>PG Diploma in Advanced Computing</option>
+                    <option>PG Diploma in Big Data Analytics</option>
+                    <option>Internship & Modular Courses</option>
+                </select>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="4"></textarea>
+                <button type="submit">Submit Enquiry</button>
+            </form>
+        </section>
+    </main>
+    <footer class="site-footer">Need help? <a href="contact.html">Contact us</a></footer>
+</body>
+</html>
